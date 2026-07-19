@@ -41,5 +41,5 @@ Backend-Focused Developer with strong fundamentals in Data Structures and Algori
 
 
 ### 🌐 Connect with Me
-[LinkedIn](https://linkedin.com/in/AryanSankliay)
+[LinkedIn](https://www.linkedin.com/in/aryan-sankaliya-005548330/)
 
