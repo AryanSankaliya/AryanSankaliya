@@ -1,46 +1,65 @@
-# Hi, I'm Aryan Sankaliya  
 
-Backend-Focused Developer with strong fundamentals in Data Structures and Algorithms and experience building full-stack web applications.
+# Hi, I'm Aryan Sankaliya
+
+**Software Developer | AI/ML Enthusiast | Backend-Focused Developer**
+
+B.Tech Computer Science Engineering student passionate about building intelligent applications, solving complex problems, and developing scalable software solutions. Strong foundation in Data Structures & Algorithms, backend development, and database management.
 
 ## About Me
-- 5th Semester B.Tech (Computer Science Engineering) student  
-- Solved 450+ LeetCode problems to strengthen problem-solving skills  
-- Strong interest in backend development and scalable system design  
-- Comfortable working with REST APIs and database integration  
+
+- 6th Semester B.Tech Computer Science Engineering student
+- Solved **600+ LeetCode problems** to strengthen problem-solving and algorithmic skills
+- LeetCode Contest Ranking: **1457** (9 Contests Participated)
+- Primary career interest in Artificial Intelligence and Machine Learning
+- Experienced in building full-stack web applications using the MERN stack
+- Familiar with backend development using ASP.NET Core
+- Interested in backend engineering, system design, and scalable applications
+- Focused on developing industry-ready skills and preparing for software engineering placements
 
 ## Technical Skills
-- Languages: Java, JavaScript, Python, C  
-- Frontend: React.js, HTML, CSS  
-- Backend: Node.js, Express.js  
-- Database: MongoDB , SQL
-- Core Subjects: Data Structures & Algorithms, DBMS  
+
+- **Languages:** Java, JavaScript, Python, C#
+- **Frontend:** React.js,
+- **Backend:** Node.js, Express.js, ASP.NET Core, REST APIs
+- **Database:** MongoDB, SQL Server
+- **AI/ML:** Machine Learning, Scikit-learn, Deep Learning (Learning)
+- **.NET Technologies:** C#, ASP.NET Core, Entity Framework Core, JWT Authentication
+- **Core Subjects:** Data Structures & Algorithms, DBMS, Object-Oriented Programming
 
 ## Currently Learning
-- Backend Development  
-- Software Engineering fundamentals  
-- Advanced DBMS
-- Machine Learning
 
+- Artificial Intelligence & Machine Learning
+- Deep Learning
+- MERN Stack Development
+- Operating Systems
+- Compiler Design
+- Cyber Security
+- DevOps & Software Engineering Practices
 
-### 📂 Completed Projects
-| Project                                   | Description                                      | Tech Stack                          | Repo                                                              | Live Demo |
+## Career Interests
+
+1. **AI & Machine Learning** – Building intelligent applications and exploring ML/DL solutions.
+2. **Full-Stack Development (MERN)** – Developing scalable applications with modern web technologies.
+3. **.NET Development** – Exploring enterprise application development.
+
+### 📂 Projects
+
+| Project | Description | Tech Stack | Repo | Live Demo |
 | ----------------------------------------- | ------------------------------------------------ | ----------------------------------- | ----------------------------------------------------------------- | --------- |
-| 🛒 **Amazon Clone**                       | UI clone of Amazon homepage                      | HTML, CSS                           | [GitHub](https://github.com/AryanSankaliya/amazon-clone)          | —         |
-| 🌍 **About India**                        | Informative website about India                  | HTML, CSS                           | [GitHub](https://github.com/AryanSankaliya/about-india)           | —         |
-| 📚 **Attendance System**                  | Simple attendance tracking system                | JavaScript                          | [GitHub](https://github.com/AryanSankaliya/attendance-system)     | [Live](https://attendance-traker-vercel.vercel.app/) |
-| 🚗 **Carpooling App**                     | Ride sharing web application                     | React                               | [GitHub](https://github.com/AryanSankaliya/carpooling-app)        | —         |
-| 💹 **Crypto Tracker**                     | Real-time cryptocurrency price tracker           | React, API                          | [GitHub](https://github.com/AryanSankaliya/crypto-tracker-react)  | —         |
-| 🎬 **IMDB Movie App**                     | Movie app with TMDB API integration              | React, TMDB API                     | [GitHub](https://github.com/AryanSankaliya/IMDB-Clone)            | [Live](https://imdbclonevercel.vercel.app/) |
-| 🕉️ **Bhagavad Gita App**                 | Gita verses with API integration                 | React, API                          | [GitHub](https://github.com/AryanSankaliya/bhagavat_gita)         | [Live](https://bhagavatgitavercel.vercel.app/) |
-| 📖 **Digital Library Management System** | Full-stack library management system             | React, Node.js, Express, MongoDB    | [GitHub](https://github.com/AryanSankaliya/Library-Management)    | [Live](https://librarymanagementvercel.vercel.app/login) |
-| 🪑 **Furniture E-commerce Website**      | Modern furniture shopping website                | React                               | [GitHub](https://github.com/AryanSankaliya/Furniture)             | [Live](https://furniturevercel.vercel.app/home) |
-| ⛳ **Golf Game**                          | Interactive golf game with user controls         | React, Node.js, Express, MongoDB | [GitHub](https://github.com/AryanSankaliya/Golf-app)                                     | [Live](https://golf-appvercel.vercel.app/)        |
-| 🛠️ **SRMS (Service Request System)**     | Service request management system (full-stack)   | React, Node.js, Express, MongoDB    | [GitHub](https://github.com/AryanSankaliya/Service-Request-Management-System)                                    | [Live](https://service-request-management-systemve-gules.vercel.app/login)       |
-
-
-
-
+| 🤖 **Cardio Disease Prediction System** | Machine learning-based cardiovascular disease prediction and health risk analysis | Python, Machine Learning, Scikit-learn, React, Flask | [GitHub](https://github.com/AryanSankaliya/CardioAI) | [Live](https://cardioai-vercel.vercel.app/) |
+| ❄️ **Polar Science** | Hackathon project focused on AI-powered scientific analysis and intelligent insights | AI/ML, React, Node.js, Express.js, MongoDB | [GitHub](https://github.com/AryanSankaliya/polar-science) | [Live](https://polar-sciencevercel-3whz-rl6sqv3f4-aryan-sankaliyas-projects.vercel.app/#overview) |
+| 🛠️ **SRMS (Service Request Management System)** | Full-stack service request management system | React, Node.js, Express, MongoDB | [GitHub](https://github.com/AryanSankaliya/Service-Request-Management-System) | [Live](https://service-request-management-systemve-gules.vercel.app/login) |
+| 📖 **Digital Library Management System** | Full-stack library management system | React, Node.js, Express, MongoDB | [GitHub](https://github.com/AryanSankaliya/Library-Management) | [Live](https://librarymanagementvercel.vercel.app/login) |
+| 🛠️ **SPMS (Student Project Management System)** | Backend system for managing student projects and academic records | ASP.NET Core, C#, SQL Server, Entity Framework Core, JWT Authentication | - | In Progress |
+| 🪑 **Furniture E-commerce Website** | Modern furniture shopping website | React | [GitHub](https://github.com/AryanSankaliya/Furniture) | [Live](https://furniturevercel.vercel.app/home) |
+| ⛳ **Golf Game** | Interactive golf game with user controls | React, Node.js, Express, MongoDB | [GitHub](https://github.com/AryanSankaliya/Golf-app) | [Live](https://golf-appvercel.vercel.app/) |
 
 ### 🌐 Connect with Me
-[LinkedIn](https://www.linkedin.com/in/aryan-sankaliya-005548330/)
 
+- **LinkedIn:** [Aryan Sankaliya](https://www.linkedin.com/in/aryan-sankaliya-005548330/)
+- **GitHub:** [AryanSankaliya](https://github.com/AryanSankaliya)
+- **LeetCode:** [View My Profile](https://leetcode.com/u/Aryan_Sankaliya/)
+
+---
+
+⭐ *Always learning, building, and improving.*
